@@ -1,14 +1,14 @@
-# Hi, I'm Irfan 👋
+# Hi, I'm Irfan
 
-Software engineer from Malaysia 🇲🇾 building full-stack web apps with **Next.js** and **TypeScript**.
+Software engineer from Malaysia building full-stack web apps with **Next.js** and **TypeScript**.
 I like shipping things real people use, from gym platforms and payment flows to AI chatbots and smart contracts.
 
-- 💼 Software Engineer at **Metabit Sdn Bhd**
-- 🎓 B.Sc. Software Engineering (Multimedia System Development), **UKM**, 3× Dean's List
-- 🌱 Currently exploring: AI-assisted development and Web3 tooling
-- 💬 Ask me about: Next.js, Stripe integrations, Docker/AWS deployment, Solidity
+- Software Engineer at **Metabit Sdn Bhd**
+- B.Sc. Software Engineering (Multimedia System Development), **UKM**, 3× Dean's List
+- Currently exploring: AI-assisted development and Web3 tooling
+- Ask me about: Next.js, Stripe integrations, Docker/AWS deployment, Solidity
 
-## 🛠️ What I've built
+## What I've built
 
 | Project | What it does | Stack |
 |---|---|---|
@@ -19,7 +19,7 @@ I like shipping things real people use, from gym platforms and payment flows to 
 | **Web3 E-commerce Demo** | NFT and memecoin contracts with airdrops, plus a storefront with Stripe checkout and Web3Auth login | Foundry, Next.js, Stripe, Web3Auth |
 | **NutriGame** (Final Year Project) | Educational nutrition game | Unity, C#, Firebase |
 
-## 🧰 Tech stack
+## Tech stack
 
 **Frontend**
 <br/>
@@ -40,7 +40,7 @@ I like shipping things real people use, from gym platforms and payment flows to 
 
 **Also worked with:** Stripe · FIUU · Meta Cloud API · OpenAI API · Unity · C# · Java
 
-## 📫 Find me
+## Find me
 
 [![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:irfannazarudin65@gmail.com)
 
