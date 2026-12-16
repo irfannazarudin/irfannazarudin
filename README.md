@@ -1,7 +1,11 @@
-# Hi, I'm Irfan
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg">
+  <img alt="Muhammad Irfan: I build the parts businesses can't afford to break. Payments, bookings, deployments and AI chat." src="assets/banner-light.svg" width="100%">
+</picture>
 
-Software engineer from Malaysia building full-stack web apps with **Next.js** and **TypeScript**.
-I like shipping things real people use, from gym platforms and payment flows to AI chatbots and smart contracts.
+Software engineer in Malaysia. I build the parts of a product that a business can't afford to break: **payments**, **bookings**, **deployments**, and the **AI chat** that talks to its customers.
+
+In production today: a booking platform with 150+ users paying by Stripe and Touch 'n Go, a WhatsApp AI assistant that answers customers and hands off to staff, and smart contracts on Optimism mainnet.
 
 - Software Engineer at **Metabit Sdn Bhd**
 - B.Sc. Software Engineering (Multimedia System Development), **UKM**, 3× Dean's List
