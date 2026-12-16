@@ -8,7 +8,18 @@ I like shipping things real people use, from gym platforms and payment flows to 
 - Currently exploring: AI-assisted development and Web3 tooling
 - Ask me about: Next.js, Stripe integrations, Docker/AWS deployment, Solidity
 
-## What I've built
+## Open source
+
+Production patterns from my day-to-day work, rebuilt from scratch as public, tested templates.
+
+| Repo | What it shows | Stack |
+|---|---|---|
+| [**fiuu-nextjs-payments**](https://github.com/irfannazarudin/fiuu-nextjs-payments) | FIUU payment gateway for Malaysia: Touch 'n Go eWallet, FPX and cards, with signed requests and verified callbacks | Next.js, TypeScript |
+| [**nextjs-stripe-subscriptions**](https://github.com/irfannazarudin/nextjs-stripe-subscriptions) | Stripe one-time payments and subscriptions with signed, idempotent webhooks and a customer portal | Next.js, TypeScript, Stripe |
+| [**whatsapp-ai-assistant**](https://github.com/irfannazarudin/whatsapp-ai-assistant) | WhatsApp customer-service bot with OpenAI tool calling, conversation memory and human handoff | Express, TypeScript, OpenAI |
+| [**ec2-docker-deploy**](https://github.com/irfannazarudin/ec2-docker-deploy) | Deploy to AWS EC2 with Docker Compose, Nginx and auto-renewing Let's Encrypt HTTPS | Docker, Nginx, Certbot, AWS |
+
+## What I've built at work
 
 | Project | What it does | Stack |
 |---|---|---|
